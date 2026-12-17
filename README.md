@@ -57,7 +57,13 @@ Kali Linux → Ubuntu Network Interface → Suricata IDS → eve.json → Wazuh 
 
 ## Lab Results and Evidence
 
-Screenshots of the final Wazuh Dashboard results will be included here.
+### 1. Suricata Alert Details
+
+![Suricata Alert](screenshots/suricata-alert-details.png)
+
+### 2. Wazuh Threat Hunting Events
+
+![Wazuh Events](screenshots/wazuh-suricata-events.png)
 
 ## Disclaimer
 
