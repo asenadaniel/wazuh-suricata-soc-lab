@@ -4,7 +4,7 @@
 
 This screenshot shows a Suricata-generated alert, including its signature, event type and protocol.
 
-![Suricata Alert](screenshots/suricata-alert-details.png)
+![Suricata Alert](/suricata-alert-details.png)
 
 ### 2. Wazuh Threat Hunting Events
 
