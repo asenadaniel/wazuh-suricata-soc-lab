@@ -1,13 +1,8 @@
-## Lab Results and Evidence
+# Lab Screenshots
 
-### 1. Suricata Alert Details
+This directory contains visual evidence from my hands-on Wazuh SIEM and Suricata IDS integration lab.
 
-This screenshot shows a Suricata-generated alert, including its signature, event type and protocol.
+## Screenshots
 
-![Suricata Alert](screenshots/suricata-alert-details.png)
-
-### 2. Wazuh Threat Hunting Events
-
-This screenshot shows Suricata detection events appearing in the Wazuh Threat Hunting dashboard.
-
-![Wazuh Events](screenshots/wazuh-suricata-events.png)
+1. `suricata-alert-details.png` – Individual Suricata detection alert displayed in Wazuh.
+2. `wazuh-suricata-events.png` – Suricata-generated events displayed in the Wazuh Threat Hunting interface.
